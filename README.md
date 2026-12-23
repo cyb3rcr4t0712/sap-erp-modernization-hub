@@ -1,6 +1,12 @@
 # SAP ERP Modernization Hub (`CAP / CDS / Fiori Elements + Java Spring Kafka + MCP Server`)
 
-Cloud-native enterprise data transformation hub modernizing legacy ERP Material records into canonical, HANA-ready entities with event-driven Kafka processing, a SAP Fiori Elements / UI5 monitor, and a Model Context Protocol (MCP) server for AI-assisted triage and DLQ replay.
+Cloud-native enterprise data transformation hub modernizing legacy ERP Material records into canonical, HANA-ready entities with event-driven Kafka processing, a SAP Fiori Elements / UI5 monitor, AI-assisted unit auto-healing, and a Model Context Protocol (MCP) server.
+
+## Live Demo
+
+![Live SAP Fiori Elements + Java 17 Spring Boot + AI Auto-Healing Demo](docs/demo.gif)
+
+*Live walkthrough: `MAT-ECC-003` (`Hydraulic Coolant Oil`, unit `XYZ`) → **Validate & Transform** (`FAILED`, AI proposes `LTR` with `0.92` confidence) → **Approve & Replay AI Fix** (`REPLAYED`, `LTR`) → **Object Page** (`JAVA_SPRING_BOOT`).*
 
 ## Architecture
 
