@@ -1,0 +1,13 @@
+{
+  "name": "sap-erp-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for inspecting and replaying SAP CAP/CDS & Kafka ERP transformation failures",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/mcp-tools.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "zod": "^3.24.2"
+  }
+}
