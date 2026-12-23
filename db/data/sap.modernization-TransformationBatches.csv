@@ -1,0 +1,2 @@
+ID,batchCode,sourceSystem,targetDomain,status,totalRecords,failedRecords
+11111111-1111-1111-1111-111111111111,BATCH-ECC-2026-01,SAP_ECC_60,MATERIAL,TRANSFORMED,2,1

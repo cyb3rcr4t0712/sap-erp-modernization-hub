@@ -1,0 +1,9 @@
+node_modules/
+mcp-server/node_modules/
+worker-java/.gradle/
+worker-java/build/
+.env
+*.db
+*.sqlite
+*.log
+.DS_Store

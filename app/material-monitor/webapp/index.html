@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP Material Transformation Monitor — SAP Fiori Elements</title>
+  <style>
+    html, body, body > div, #container, #container-uiarea {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+  <script>
+    window['sap-ushell-config'] = {
+      defaultRenderer: 'fiori2',
+      applications: {
+        'MaterialMonitor-display': {
+          title: 'ERP Material Transformation Monitor',
+          description: 'Legacy-to-Canonical SAP CAP & Kafka Monitor',
+          additionalInformation: 'SAPUI5.Component=sap.modernization.materialmonitor',
+          applicationType: 'URL',
+          url: './'
+        }
+      }
+    };
+  </script>
+  <script
+    id="sap-ushell-bootstrap"
+    src="https://sapui5.hana.ondemand.com/test-resources/sap/ushell/bootstrap/sandbox.js">
+  </script>
+  <script
+    id="sap-ui-bootstrap"
+    src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"
+    data-sap-ui-libs="sap.m, sap.ushell, sap.fe.templates"
+    data-sap-ui-theme="sap_horizon"
+    data-sap-ui-resourceroots='{
+      "sap.modernization.materialmonitor": "./"
+    }'
+    data-sap-ui-compatVersion="edge"
+    data-sap-ui-async="true"
+    data-sap-ui-frameOptions="allow"
+    data-sap-ui-flexibilityServices='[{"connector": "LocalStorageConnector"}]'>
+  </script>
+  <script>
+    window.addEventListener('load', function () {
+      sap.ui.getCore().attachInit(function () {
+        sap.ushell.Container.createRendererInternal(null, true).then(function (oContent) {
+          oContent.placeAt('content');
+        });
+      });
+    });
+  </script>
+</head>
+<body class="sapUiBody" id="content"></body>
+</html>
